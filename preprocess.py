@@ -10,7 +10,7 @@ import pandas as pd
 
 # ký tự điều khiển 
 # ký tự ẩn
-# ký tự BOM uft-8
+# ký tự BOM uft
 CTRL_RE = re.compile(r"[\u0000-\u0008\u000b\u000c\u000e-\u001f\u200b-\u200f\ufeff]")
 
 # ký tự space

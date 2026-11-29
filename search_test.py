@@ -28,7 +28,8 @@ while True:
     # chuyển câu hỏi -> vector
     vec = model.encode([cau_sach], max_length=256)["dense_vecs"][0]
 
-    # truy vấn Top-k: độ tương đồng = 1 - khoảng cách
+    # truy vấn Top-k: độ tương đồng = 1 - khoảng cách 
+    # khoang_cach(A, B) = (A . B) / (|A| * |B|)
     cur.execute(
         """SELECT MaCauHoi, MaMonHoc, Bloom, CLO, EmbedText,
                   1 - (Embedding <=> %s) AS do_tuong_dong

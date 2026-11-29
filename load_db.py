@@ -16,7 +16,7 @@ conn = psycopg2.connect(
     host="localhost", port=5433,
     dbname="ngan_hang_cau_hoi", user="postgres", password="123456",
 )
-register_vector(conn)          # cho phép truyền numpy array vào cột vector
+register_vector(conn)         
 cur = conn.cursor()
 
 # Nạp bảng MonHoc 
