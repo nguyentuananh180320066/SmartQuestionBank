@@ -1,6 +1,16 @@
-.venv/
 # môi trường venv những thư viện đã cài
 # pip install FlagEmbedding pandas openpyxl
 # pip install transformers==4.57.1 sentence-transformers==5.2.0 datasets==4.4.1 huggingface-hub==0.36.2
 # pip install psycopg2-binary pgvector
+.venv/
+
+# python 
 __pycache__/
+
+# java netbeans
+web-java/build/
+web-java/dist/
+web-java/nbproject/private/
+*.class
+/frontend-java/nbproject/private/
+/frontend-java/build/
